@@ -2404,6 +2404,26 @@ class Mail2():
         mail.sendmail(self.fromaddr, self.toaddrs, text)
         mail.quit()
 
+    def send_mailx(self):
+
+        """Method:  send_mailx
+
+        Description:  Opens a subprocess to mail out the message and subject
+            to the email address using mailx.
+
+        Note:  This was created due to the some mail guards not working with
+            the smtplib module, but will work fine with mailx.
+
+        Arguments:
+
+        """
+
+        proc1 = subprocess.Popen(                   # pylint:disable=R1732
+            ['echo', self.msg.as_string()], stdout=subprocess.PIPE)
+        proc2 = subprocess.Popen(                   # pylint:disable=R1732
+            ['mailx', '-s', self.subj, self.toaddrs], stdin=proc1.stdout)
+        proc2.wait()
+
 
 class Mail(System):
 

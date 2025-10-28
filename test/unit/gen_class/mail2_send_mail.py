@@ -2,10 +2,10 @@
 
 """Program:  mail2_send_mail.py
 
-    Description:  Unit testing of Mail2.send_mail in gen_libs.py.
+    Description:  Unit testing of Mail2.send_mail in gen_class.py.
 
     Usage:
-        test/unit/gen_libs/mail2_send_mail.py
+        test/unit/gen_class/mail2_send_mail.py
 
     Arguments:
 
