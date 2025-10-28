@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on "Keep a Changelog".  This project adheres to Semantic Versioning.
 
 
+## [4.1.1] - 2025-10-28
+- Added mailx ability to Mail2 class.
+
+### Added
+- gen_class.Mail2.send_mailx: Opens a subprocess to mail out the message and subject to the email address using mailx.
+
+### Changed
+- Documentation changes.
+
+
 ## [4.1.0] - 2025-09-23
 - Updated simplejson==3.19.2
 - Updated chardet==5.0.0
