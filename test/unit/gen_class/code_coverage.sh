@@ -88,6 +88,7 @@ coverage run -a --source=gen_class test/unit/gen_class/mail2_init.py
 coverage run -a --source=gen_class test/unit/gen_class/mail2_add_attachment.py
 coverage run -a --source=gen_class test/unit/gen_class/mail2_add_text.py
 coverage run -a --source=gen_class test/unit/gen_class/mail2_send_mail.py
+coverage run -a --source=gen_class test/unit/gen_class/mail2_send_mailx.py
 coverage run -a --source=gen_class test/unit/gen_class/programlock_del.py
 coverage run -a --source=gen_class test/unit/gen_class/programlock_init.py
 coverage run -a --source=gen_class test/unit/gen_class/progressbar_calc_and_update.py

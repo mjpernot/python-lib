@@ -2,7 +2,7 @@
 
 """Program:  dict_out.py
 
-    Description:  Unit testing of dict_out in gen_libs.py.
+    Description:  Unit testing of dict_out in gen_class.py.
 
     Usage:
         test/unit/gen_class/dict_out.py

@@ -2,10 +2,10 @@
 
 """Program:  mail_read_stdin.py
 
-    Description:  Unit testing of read_stdin in gen_libs.py.
+    Description:  Unit testing of Mail.read_stdin in gen_class.py.
 
     Usage:
-        test/unit/gen_libs/mail_read_stdin.py
+        test/unit/gen_class/mail_read_stdin.py
 
     Arguments:
 
